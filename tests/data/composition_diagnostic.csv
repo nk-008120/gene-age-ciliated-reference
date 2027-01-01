@@ -1,0 +1,28 @@
+cohort,patient,n_types,pooled,per_type_range,per_type_sd,largest_single_removal,flagged_types
+"Lung, discovery",06,4,-0.1582,0.2864,0.1354,0.1512,
+"Lung, discovery",08,4,-0.1519,0.288,0.1315,0.1135,
+"Lung, discovery",09,4,-0.1351,0.3135,0.1445,0.0415,
+"Lung, discovery",18,4,-0.0909,0.2535,0.1226,0.1664,Ciliated
+"Lung, discovery",19,4,-0.0135,0.3362,0.1547,0.0649,AT2;Ciliated
+"Lung, discovery",20,4,-0.0297,0.3013,0.1435,0.0678,Ciliated
+"Lung, discovery",28,3,-0.0046,0.1588,0.08,0.0654,AT2
+"Lung, discovery",30,4,-0.0692,0.3188,0.1391,0.1413,Ciliated
+"Lung, discovery",31,4,-0.0731,0.2998,0.1421,0.127,Ciliated
+"Lung, discovery",34,4,-0.0257,0.3122,0.1454,0.1026,AT2;Ciliated
+"Lung, replication",46,3,-0.0005,0.3623,0.1833,0.0526,Alveolar cell type 1;Alveolar cell type 2;Ciliated
+"Lung, replication",P1,3,0.0336,0.31,0.1602,0.1179,Alveolar cell type 1;Ciliated
+"Lung, replication",P2,4,-0.2012,0.3629,0.178,0.2938,Ciliated
+"Lung, replication",P3,4,-0.2435,0.4719,0.1998,0.3392,Ciliated
+"Lung, replication",P4,4,-0.1496,0.3906,0.1732,0.154,Ciliated
+"Lung, replication",P5,3,0.061,0.4135,0.2132,0.1469,Ciliated
+"Lung, replication",3,4,0.1363,0.4023,0.1764,0.0967,
+"Lung, replication",4,4,0.3018,0.3282,0.1425,0.0873,
+"Lung, replication",5,4,0.1203,0.3545,0.16,0.0772,
+"Lung, replication",6,4,0.128,0.54,0.2308,0.1605,Ciliated
+"Lung, replication",7,4,0.0414,0.4815,0.2172,0.2177,Alveolar cell type 1;Ciliated
+"Lung, replication",8,4,0.0109,0.3747,0.1775,0.122,Alveolar cell type 1;Alveolar cell type 2;Ciliated
+"Lung, replication",LX682,4,-0.276,0.4274,0.1853,0.2394,
+Melanoma,79,2,-0.01,0.0164,0.0116,0.0307,T cell
+Melanoma,80,4,0.2773,0.2438,0.1122,0.0883,
+Melanoma,88,3,0.128,0.2446,0.1263,0.0867,
+Melanoma,89,3,0.0734,0.2539,0.1292,0.0529,

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: If you use this software, please cite both the software and the paper.
+title: Gene-age shift estimation for single-cell tumour-versus-normal comparisons
+abstract: >-
+  Code accompanying a study showing that a single-cell tumour-versus-normal
+  gene-age index is controlled by whether the normal reference contains
+  ciliated cells, and that the responsible genes are the ciliary axoneme.
+type: software
+authors:
+  - family-names: Kalani
+    given-names: Nishit
+    orcid: https://orcid.org/0009-0005-8025-6050
+version: 1.0.0
+date-released: 2027-01-01
+license: MIT
+repository-code: https://github.com/nk-008120/gene-age-ciliated-reference
+keywords:
+  - phylostratigraphy
+  - single-cell RNA-seq
+  - cell-type composition
+  - motile cilia
+  - cancer transcriptomics

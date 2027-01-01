@@ -1,0 +1,25 @@
+# data are public and fetched, never committed
+data/sources/*
+data/derived/*
+!data/*/README.md
+!data/*/.gitkeep
+*.h5ad
+*.npz
+*.gct.gz
+*.gtf.gz
+
+# outputs
+results/*
+!results/.gitkeep
+
+# python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/
+
+# os
+.DS_Store
