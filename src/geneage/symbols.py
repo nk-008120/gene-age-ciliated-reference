@@ -19,7 +19,7 @@ import numpy as np
 def symbol_tau(hgnc_path: str, tau_path: str) -> dict[str, float]:
     """Tissue specificity per HGNC symbol, via the Ensembl-to-symbol map."""
     e2s = {r["ensembl_gene_id"]: r["symbol"]
-           for r in csv.DictReader(open(hgnc_path), delimiter="\t")
+           for r in csv.DictReader(open(hgnc_path, encoding="utf-8"), delimiter="\t")
            if r["ensembl_gene_id"] and r["symbol"]}
     raw = pickle.load(open(tau_path, "rb"))
     out: dict[str, float] = {}

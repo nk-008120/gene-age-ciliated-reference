@@ -15,7 +15,7 @@ CILIA_PATTERN = r"CILIU|AXONEM|DYNEIN|CILIARY|FLAGELL"
 def read_gmt(path: str) -> dict[str, set[str]]:
     """Read a GMT file into {set name: {gene symbols}}."""
     out: dict[str, set[str]] = {}
-    with open(path) as fh:
+    with open(path, encoding="utf-8") as fh:
         for line in fh:
             parts = line.rstrip("\n").split("\t")
             if len(parts) > 2:

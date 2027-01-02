@@ -185,3 +185,15 @@ than the two arms the deletion table requires, so reproducing them means requant
 raw series from the original accessions. The accessions are listed in `S12_accessions.csv`
 alongside the paper. This is a real gap, not a packaging oversight, and it is the one part
 of the paper a reader cannot rerun from here.
+
+## Reproducing the figures
+
+    export GENEAGE_TABLES=$PWD/tables
+    python3 analysis/05_figures.py
+
+Four of the five figures come from the committed tables alone. The depth-matched control
+needs the single-cell pseudobulk, which is not deposited; build its input first with
+`python3 analysis/07_depth_matched.py` and `GENEAGE_DATA` set, then rerun the figures.
+
+The composition diagnostic is not regenerated: the per-type range endpoints it draws are
+not recorded in `S33_composition_diagnostic.csv`.

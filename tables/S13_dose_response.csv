@@ -1,0 +1,24 @@
+lab,stop,cells,line,shift,markers,entered
+van Wijnen,crowded,primary,fat stem cells,0.391,5.23,True
+Arany,crowded,primary,HUVEC,0.356,2.14,True
+Spencer,crowded,immortalised,MCF10A,0.231,1.19,True
+Ghaemmaghami,crowded,immortalised,HCA2,0.225,2.32,True
+Samant,crowded,primary,IMR90,0.173,1.58,True
+Peeper and van Steensel,starved,immortalised,TIG3,0.307,5.18,True
+Pereira,starved,immortalised,RPE1,0.274,2.64,True
+Loewer and Legewie,starved,immortalised,MCF10A,0.274,3.32,True
+Morris,starved,immortalised,RPE1,0.266,2.02,True
+Bracken,starved,immortalised,TIG3,0.243,1.84,True
+Eskiw,starved,primary,2DD,0.229,2.18,True
+Lowe,starved,primary,IMR90,0.226,2.64,True
+Campisi and Desprez,starved,primary,lung fibroblasts,0.209,2.42,True
+Gil,starved,primary,IMR90,0.187,1.14,True
+Agami,starved,immortalised,BJ,0.177,1.81,True
+Civelek,starved,primary,aortic muscle,0.171,2.29,True
+Nakao,starved,primary,IMR90,0.151,2.66,True
+Mullen,starved,primary,liver stellate,0.075,1.94,True
+Bautch,,,,0.129,0.27,False
+Ekwall,,,,0.129,0.47,False
+Zhang and Wang,,,,-0.007,-0.02,False
+Hall,,,,0.134,1.56,False
+Wistow and Peterson,,,,-0.072,0.05,False
